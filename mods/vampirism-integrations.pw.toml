@@ -1,0 +1,13 @@
+name = "Vampirism Integrations"
+filename = "vampirism_integrations-1.21.1-1.11.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ygTFuViO/versions/YBwIUuqu/vampirism_integrations-1.21.1-1.11.1.jar"
+hash-format = "sha512"
+hash = "83a6378302b84f251027265288712858525904482f2e5dd523c0b25f81d93fccc4933593d45a739ec12bfcf97085216b9844b66b635483380df35bb0e3a1f94b"
+
+[update]
+[update.modrinth]
+mod-id = "ygTFuViO"
+version = "YBwIUuqu"

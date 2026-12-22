@@ -1,0 +1,13 @@
+name = "Vampirism"
+filename = "Vampirism-1.21-1.10.14.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jVZ0F1wn/versions/r1b70uVG/Vampirism-1.21-1.10.14.jar"
+hash-format = "sha512"
+hash = "bf2ae691285e5465a8df1662a1aab26223f08f7d8aad7a660ae5f8e31cfbf72062e10001a48bbf00ba1c218adb97557bf49f7e5d55b5adb1acbd0257d31a38e9"
+
+[update]
+[update.modrinth]
+mod-id = "jVZ0F1wn"
+version = "r1b70uVG"

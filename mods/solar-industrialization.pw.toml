@@ -1,0 +1,13 @@
+name = "Solar Industrialization"
+filename = "solar_industrialization-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hzZIOLyh/versions/jOIfFxbr/solar_industrialization-1.1.0.jar"
+hash-format = "sha512"
+hash = "63918efec0a52905ba9149f2667d4f07e4b50a473eba75bf22be4f7c79bd962450da9125ddb22a17035c6fb6d6da1372767c06594af17a93095486a4aa6a0696"
+
+[update]
+[update.modrinth]
+mod-id = "hzZIOLyh"
+version = "jOIfFxbr"

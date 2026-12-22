@@ -1,0 +1,13 @@
+name = "Coleus"
+filename = "coleus-1.4.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/RxFR6Bi3/versions/PckvRcb2/coleus-1.4.0.jar"
+hash-format = "sha512"
+hash = "1d50c9cefc8e01777214eb93e32c4b18710bfd2ddb5eb791fec8242abd0c014f9ef63fdfb00de6c40b107deaa4366c37806dc786c0e1a87c507f1420e0fc3174"
+
+[update]
+[update.modrinth]
+mod-id = "RxFR6Bi3"
+version = "PckvRcb2"

@@ -1,0 +1,13 @@
+name = "Trickster"
+filename = "trickster-2.0.0-beta.48.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZdEfcqro/versions/1u5hNXXD/trickster-2.0.0-beta.48.jar"
+hash-format = "sha512"
+hash = "763dae75223209a5886f7a0b7c59daf9022bc0d411568c6659cab00bb6dcef6457689033e9ffd9391bad4f4486f10e3b44aee5a388dd13387bb2a5de15e4d4c8"
+
+[update]
+[update.modrinth]
+mod-id = "ZdEfcqro"
+version = "1u5hNXXD"
