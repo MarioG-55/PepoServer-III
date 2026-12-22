@@ -1,0 +1,11 @@
+name = "Hemalurgy"
+filename = "CosmereHemalurgy-1.21.1-21.1.268-0.8.118.jar"
+side = "both"
+
+[download]
+url = "https://github.com/MarioG-55/PepoServer-III/raw/refs/heads/main/otrosMods/CosmereHemalurgy-1.21.1-21.1.268-0.8.118.jar"
+
+# A number of tools can generate the hash for you, including 7-zip and sha256sum
+# packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
+hash-format = "sha256"
+hash = "772156ae33669abe02bd77a3c2d779c30829086267fcf6902899c3c13229a8d4"

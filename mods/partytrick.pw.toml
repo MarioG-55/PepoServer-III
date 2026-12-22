@@ -1,0 +1,11 @@
+name = "partytrick"
+filename = "partytrick-4.2.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/MarioG-55/PepoServer-III/raw/refs/heads/main/otrosMods/partytrick-4.2.0.jar"
+
+# A number of tools can generate the hash for you, including 7-zip and sha256sum
+# packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
+hash-format = "sha256"
+hash = "e8629b43c645ae4ceefefa437926b7875f5a09580ac372ece2bb30ff3250dcb6"

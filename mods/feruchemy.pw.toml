@@ -1,0 +1,11 @@
+name = "Feruchemy"
+filename = "CosmereFeruchemy-1.21.1-21.1.268-0.8.118.jar"
+side = "both"
+
+[download]
+url = "https://github.com/MarioG-55/PepoServer-III/raw/refs/heads/main/otrosMods/CosmereFeruchemy-1.21.1-21.1.268-0.8.118.jar"
+
+# A number of tools can generate the hash for you, including 7-zip and sha256sum
+# packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
+hash-format = "sha256"
+hash = "629e2144ee47694f45844a883d00c454950db3cd9524094af45aa6f933f014b1"

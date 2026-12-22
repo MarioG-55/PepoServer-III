@@ -1,0 +1,11 @@
+name = "Cosmere"
+filename = "Cosmere-1.21.1-21.1.268-0.8.118.jar"
+side = "both"
+
+[download]
+url = "https://github.com/MarioG-55/PepoServer-III/raw/refs/heads/main/otrosMods/Cosmere-1.21.1-21.1.268-0.8.118.jar"
+
+# A number of tools can generate the hash for you, including 7-zip and sha256sum
+# packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
+hash-format = "sha256"
+hash = "e96ee88af4e3ac8123db17addf4af895922bb759ca13c336251f07f1e85378b1"

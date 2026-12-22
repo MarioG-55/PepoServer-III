@@ -1,0 +1,11 @@
+name = "owolib"
+filename = "owo-lib-neoforge-0.13.0-alpha.15+1.21.jar"
+side = "both"
+
+[download]
+url = "https://github.com/MarioG-55/PepoServer-III/raw/refs/heads/main/otrosMods/owo-lib-neoforge-0.13.0-alpha.15+1.21.jar"
+
+# A number of tools can generate the hash for you, including 7-zip and sha256sum
+# packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
+hash-format = "sha256"
+hash = "4734f3cf3954eed86930b1c48dad20a68de912a22823712609356b14c5588ec6"
