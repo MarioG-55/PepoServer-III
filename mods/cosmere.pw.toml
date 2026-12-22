@@ -8,4 +8,4 @@ url = "https://github.com/MarioG-55/PepoServer-III/raw/refs/heads/main/otrosMods
 # A number of tools can generate the hash for you, including 7-zip and sha256sum
 # packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
 hash-format = "sha256"
-hash = "e96ee88af4e3ac8123db17addf4af895922bb759ca13c336251f07f1e85378b1"
+hash = "1a40b7e6e4560988a5bbd5681ca042be0e72f5cfa5366e7c9fd28d549ddfea29"
