@@ -11,7 +11,7 @@ metafile = true
 
 [[files]]
 file = "mods/allomancy.pw.toml"
-hash = "960617789dc08e87a261b46c71aece18288631a814b1a4c290f09ecbe717c65d"
+hash = "f353ecf73bf2b430cbc6ed9836fbb3093b4c96e0d404ac9883b63966094f7b3f"
 metafile = true
 
 [[files]]
@@ -126,7 +126,7 @@ metafile = true
 
 [[files]]
 file = "mods/cosmere.pw.toml"
-hash = "ae2103e892606791e2b98ddd96b1e332dcef2ba9c9bb32935b66f0b8ec929ce1"
+hash = "211d7f5db49d64e5247c548e6a1222b0697b84f780bf799cde6b9537fbb19502"
 metafile = true
 
 [[files]]
@@ -281,7 +281,7 @@ metafile = true
 
 [[files]]
 file = "mods/feruchemy.pw.toml"
-hash = "1177ef09fb3de44d33795436bb97d6ec1c2361d57920d445e57636901e472b2b"
+hash = "22640bec60893ab9231588fa53993f3348e4825f1dc9e772628a31a4c9d7d36d"
 metafile = true
 
 [[files]]
@@ -311,7 +311,7 @@ metafile = true
 
 [[files]]
 file = "mods/hemalurgy.pw.toml"
-hash = "4a3e05428df17eb37170cbb00bd2574897d1f42a848d93eecf0add72f1b7c3e1"
+hash = "a688727fed9722a02dc04cc40ec5b5db29d62423cc555fd89ac7593b95d6b3dc"
 metafile = true
 
 [[files]]
@@ -421,17 +421,17 @@ metafile = true
 
 [[files]]
 file = "mods/owofix.pw.toml"
-hash = "634ebe5b0a5a922705901f57f21fe65533817f4f793999e46526c8dd630321dd"
+hash = "57bd98f891688255bdd0ebb79dca6cb2880288e9d77669c09b74bdf3238c9bcd"
 metafile = true
 
 [[files]]
 file = "mods/owolib.pw.toml"
-hash = "c44208054e13a8ffae7cf6b5facc0d47f934a31ca1484d32eff061b92c54dcc8"
+hash = "efc6308bdf41f2e1f5ca3745cfcafab5eedf9f41703a920c07282b4966cc375e"
 metafile = true
 
 [[files]]
 file = "mods/partytrick.pw.toml"
-hash = "8a0fc190376a3704d43dbfafcc16d2c1ae57dd9b23a4b81ab4cd9391fca07459"
+hash = "63a74d29132ba8308ce8fee3a7f58d3efaa68aee27a37131e09dcf37e786b2cc"
 metafile = true
 
 [[files]]
