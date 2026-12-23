@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = ".github/workflows/build-modpack.yml"
-hash = "cab556e86f3caf7419118cf2b5ae718e2473a500732866c123fea8d49707cfd8"
+hash = "91762e1232d776ff9b89e9d48355229e89f982339a2d7ca8124f803dbc1c0c4e"
 
 [[files]]
 file = "config/cosmere/CosmereClient.toml"
-hash = "e89c579e64db8f974bce81a5f045c8b6386e77708ebeea73ce61a2857d353c0f"
+hash = "669b4edc2a0fe3f843efb457217e4383edbcf91526ff636b08590cf50bd11180"
 
 [[files]]
 file = "config/lithium.properties"
