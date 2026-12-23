@@ -126,7 +126,7 @@ metafile = true
 
 [[files]]
 file = "mods/cosmere.pw.toml"
-hash = "349a2832877b386f4b2e66455dd987840c1766025c3a901bda42c41f68852928"
+hash = "8b1a6d02cc382c416aede73092b5ab30360bd671616db611436fae1ce7e9fcca"
 metafile = true
 
 [[files]]
@@ -546,7 +546,7 @@ metafile = true
 
 [[files]]
 file = "otrosMods/Cosmere-1.21.1-21.1.268-0.8.118.jar"
-hash = "1a40b7e6e4560988a5bbd5681ca042be0e72f5cfa5366e7c9fd28d549ddfea29"
+hash = "e013ec4a8356f6499bfa47c9f133480fc5824700df95025c5445c8eb7952bbf5"
 
 [[files]]
 file = "otrosMods/CosmereAllomancy-1.21.1-21.1.268-0.8.118.jar"
