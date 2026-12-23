@@ -1,50 +1,65 @@
-
 name: Build Minecraft Modpack
-
+ 
 on:
   push:
     branches:
       - main
-  release:
-    types: [published]
   workflow_dispatch:
-
+ 
 permissions:
-  contents: read
-
+  contents: write
+ 
+concurrency:
+  group: modpack-release
+  cancel-in-progress: false
+ 
 jobs:
   build:
     runs-on: ubuntu-latest
-
+ 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-
+ 
       - name: Set up Go
         uses: actions/setup-go@v5
         with:
           go-version: '1.24.x'
-
+ 
       - name: Install Packwiz
         run: |
           go install github.com/packwiz/packwiz@latest
           echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
-
+ 
       - name: Refresh modpack index
         run: packwiz refresh --yes
-
+ 
       - name: Export modpack
         run: |
           mkdir -p dist
           packwiz curseforge export \
             --yes \
             --side client \
-            --output dist/modpack.zip
-
-      - name: Upload modpack.zip
-        uses: actions/upload-artifact@v7
-        with:
-          path: dist/modpack.zip
-          archive: false
-          retention-days: 30
-
+            --output dist/CURSEFORGE.zip
+ 
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION=$(grep -m1 '^version *=' pack.toml | cut -d'"' -f2)
+          if [ -z "$VERSION" ]; then
+            echo "No version found in pack.toml"
+            exit 1
+          fi
+          TAG="v$VERSION"
+ 
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "$TAG already exists. Bump the version in pack.toml to release again."
+            exit 0
+          fi
+ 
+          gh release create "$TAG" dist/CURSEFORGE.zip PRISM_LAUNCHER.zip \
+            --target "$GITHUB_SHA" \
+            --title "$TAG" \
+            --generate-notes
+ 

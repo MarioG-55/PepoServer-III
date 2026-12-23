@@ -263,6 +263,11 @@ hash = "f22123961d6fd48c33572b1e4183acd88599552c676f2ce32a7ebc53c0f2280c"
 metafile = true
 
 [[files]]
+file = "mods/exposure.pw.toml"
+hash = "2c88d3eceb7be9c5964ca32c24612ca08d7326b4cb06104e98d56efa777de640"
+metafile = true
+
+[[files]]
 file = "mods/extended-industrialization.pw.toml"
 hash = "9924b11b7f3224e043ddf494feb939c98fcc5cb5d27ef809845983d2e501aa08"
 metafile = true
