@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = ".github/workflows/build-modpack.yml"
-hash = "91762e1232d776ff9b89e9d48355229e89f982339a2d7ca8124f803dbc1c0c4e"
-
-[[files]]
 file = "config/cosmere/CosmereClient.toml"
 hash = "669b4edc2a0fe3f843efb457217e4383edbcf91526ff636b08590cf50bd11180"
 
