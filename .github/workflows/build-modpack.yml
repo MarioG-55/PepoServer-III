@@ -1,0 +1,50 @@
+
+name: Build Minecraft Modpack
+
+on:
+  push:
+    branches:
+      - main
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.24.x'
+
+      - name: Install Packwiz
+        run: |
+          go install github.com/packwiz/packwiz@latest
+          echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
+
+      - name: Refresh modpack index
+        run: packwiz refresh --yes
+
+      - name: Export modpack
+        run: |
+          mkdir -p dist
+          packwiz curseforge export \
+            --yes \
+            --side client \
+            --output dist/modpack.zip
+
+      - name: Upload modpack.zip
+        uses: actions/upload-artifact@v7
+        with:
+          path: dist/modpack.zip
+          archive: false
+          retention-days: 30
+

@@ -1,0 +1,24 @@
+#Client Config. This config only exists on the client
+[cosmere]
+	#Lets you disable cosmere item and block tinting for metal items and blocks
+	disableItemTinting = false
+	#Disables the HUD for selected power
+	disableSelectedManifestationHud = true
+	#X coordinate for the HUD
+	# Default: 10
+	# Range: > 0
+	hudXCoordinate = 10
+	#Y coordinate for the HUD
+	# Default: 40
+	# Range: > 0
+	hudYCoordinate = 40
+	#Width of the HUD
+	# Default: 140
+	# Range: > 0
+	hudSizeX = 140
+	#Height of the HUD
+	# Default: 30
+	# Range: > 0
+	hudSizeY = 30
+	#Disables the chat message alerting you when you active or save a power state
+	disableActivatorChatMessage = false
