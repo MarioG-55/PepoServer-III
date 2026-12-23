@@ -1,8 +1,20 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/botania-common.toml"
+hash = "38362ca6e3dd375857deef3c43a71a822b720cd3713b2b5d5f7e81a21319f472"
+
+[[files]]
 file = "config/cosmere/CosmereClient.toml"
 hash = "669b4edc2a0fe3f843efb457217e4383edbcf91526ff636b08590cf50bd11180"
+
+[[files]]
+file = "config/create_dragons_plus-server.toml"
+hash = "2241a6cdc76b52dbcd925a628fa80d65ced8bd2641966ec1041b41dd68d6b1bd"
+
+[[files]]
+file = "config/createcobblestone-common.toml"
+hash = "7a57013e3cbb0a57c2a4d2a6efeb00f4098bbdee7d843c41fc7b363fd08555ac"
 
 [[files]]
 file = "config/lithium.properties"
