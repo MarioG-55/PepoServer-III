@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = ".editorconfig"
-hash = "efd604bccddc7c63887ce52f8db5c5f55dc2bd6ab3e9260cc4e1c35a9d643eeb"
-
-[[files]]
 file = "config/botania-common.toml"
 hash = "38362ca6e3dd375857deef3c43a71a822b720cd3713b2b5d5f7e81a21319f472"
 
