@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = ".editorconfig"
+hash = "efd604bccddc7c63887ce52f8db5c5f55dc2bd6ab3e9260cc4e1c35a9d643eeb"
+
+[[files]]
 file = "config/botania-common.toml"
 hash = "38362ca6e3dd375857deef3c43a71a822b720cd3713b2b5d5f7e81a21319f472"
 
@@ -23,6 +27,11 @@ hash = "25be28fc0f04262ee36990e2456878b92f1177f139e7446b08a93938bedb35c6"
 [[files]]
 file = "mods/accessories.pw.toml"
 hash = "2017362c793d95887d38b3353abb7c77f212175e82ed848296575ea0e466b7d7"
+metafile = true
+
+[[files]]
+file = "mods/adorable-hamster-pets.pw.toml"
+hash = "fd9698b3a981f1be9e64c2ef952a390f53cdd763199d567c6ec51e2b189772ad"
 metafile = true
 
 [[files]]
@@ -331,6 +340,11 @@ hash = "f2849c357f9c82d017ff71c6d5e91ac8e51d6b0f2de9e7ae8d95bfb81759cd63"
 metafile = true
 
 [[files]]
+file = "mods/geckolib.pw.toml"
+hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
+metafile = true
+
+[[files]]
 file = "mods/guideme.pw.toml"
 hash = "afbf995d300c4337cc36704087731f5c9a3d7bc49f9110bcfe72b9c345f24bd7"
 metafile = true
@@ -338,6 +352,11 @@ metafile = true
 [[files]]
 file = "mods/hemalurgy.pw.toml"
 hash = "a688727fed9722a02dc04cc40ec5b5db29d62423cc555fd89ac7593b95d6b3dc"
+metafile = true
+
+[[files]]
+file = "mods/hexerei.pw.toml"
+hash = "bd496127dfae8939188c1eb6d6e77930a2f89514308169abed5d27a7b3199ac2"
 metafile = true
 
 [[files]]
@@ -543,6 +562,16 @@ metafile = true
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
 hash = "5c98e0e94eeb4867266a1d3cfabafa3f31922e8022b2228b80a250cf13b81a10"
+metafile = true
+
+[[files]]
+file = "mods/tarot-card-booster-packs.pw.toml"
+hash = "9cb3fb69dcfcaf0813544b8531a24382e0b533b1151da19badc0cc2916f7f655"
+metafile = true
+
+[[files]]
+file = "mods/tarotcards-remastered.pw.toml"
+hash = "301902ffbfddf70a3ab4fe2d952411d2b057ce7bd61af0a11962493d0d780685"
 metafile = true
 
 [[files]]

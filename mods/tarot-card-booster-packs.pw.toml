@@ -1,0 +1,13 @@
+name = "Tarot Card Booster Packs"
+filename = "tarot_card_booster_packs-2.1.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tYO88Ddl/versions/FzTrXrW8/tarot_card_booster_packs-2.1.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "eac56534913924d1b0148b4e1c7ef00e8276314def15ebcd1392b36031dd1bc2bd7259492e1bc7a189348c714e5397e2edac7c050134716dd48c1ce0731a4358"
+
+[update]
+[update.modrinth]
+mod-id = "tYO88Ddl"
+version = "FzTrXrW8"
