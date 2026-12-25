@@ -1,12 +1,12 @@
 name = "Pepo Server III"
 author = "Mario"
-version = "1.0.3"
+version = "1.0.4"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "5fd36e3e48fda35b298ba128c09089ff08b41610bcb42184a57b68123d4bd611"
+hash = "823e6a75047321863b43b25c52bf4a4fa3852b1e7fc4f824112c490251fb692d"
 
 [versions]
 minecraft = "1.21.1"
